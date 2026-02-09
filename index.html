@@ -70,9 +70,9 @@
     -->
     <nav>
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
     
@@ -84,7 +84,10 @@
       Use <h1> only once per page for the main title.
     -->
     
-    <!-- TODO #2: Add your heading here -->
+    <section class="hero">
+      <h1>PF Portfolio</h1>
+      <p>Computer Science student interested in web development.</p>
+    </section>
     
   </header>
   
@@ -99,7 +102,13 @@
       Example: <p>Hi! I'm a student learning web development. I love coding!</p>
     -->
     
-    <!-- TODO #3: Add your paragraph here -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="about-content">
+        <img src="assets/profile.png" alt="Profile picture" class="profile-img">
+        <p>I'm a student learning web development. I enjoy building websites and learning new technologies. This portfolio showcases some of my recent projects.</p>
+      </div>
+    </section>
     
     <!--
       TODO #4: Create a list of your favorite things.
@@ -151,7 +160,30 @@
       </section>
     -->
     
-    <!-- TODO #7: Add your new section here -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-card">
+        <h3>Personal Website</h3>
+        <p>A simple portfolio website built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="project-card">
+        <h3>Todo List App</h3>
+        <p>A web application for managing daily tasks and reminders.</p>
+      </div>
+      <div class="project-card">
+        <h3>Weather Dashboard</h3>
+        <p>An interactive dashboard displaying current weather information.</p>
+      </div>
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A basic calculator application with a clean user interface.</p>
+      </div>
+    </section>
+    
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>You can reach me at: <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+    </section>
     
   </main>
   
@@ -161,7 +193,7 @@
     Common footer content: copyright info, links, contact info.
   -->
   <footer>
-    <p>Created during the Website Building Workshop</p>
+    <p>© 2026 PF</p>
     <!-- TODO #8: Add your name or a personal message to the footer -->
   </footer>
   

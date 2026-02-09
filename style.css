@@ -42,7 +42,8 @@
   These are your base styles - everything inherits from here.
 */
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
   /*
     TODO #1: Change the font-family to something you like.
     Common options:
@@ -61,7 +62,7 @@ body {
   color: #333;
   /* This is the default text color (dark gray, almost black). */
 
-  background-color: #ffffff;
+  background-color: #f8f8f8;
   /*
     TODO #2: Change the background-color to something you like.
     You can use:
@@ -91,8 +92,15 @@ header {
     - margin-bottom: 30px; (space below the header)
   */
 
-  /* TODO #3: Add your header styles here */
-  margin-bottom: 30px;
+  background-color: #ffffff;
+  padding: 40px 20px 60px 20px;
+  margin-bottom: 40px;
+}
+
+.hero {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 /* ============================================
@@ -111,7 +119,7 @@ nav {
   padding: 0;
   /* Remove default padding */
 
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   /* Space below the navigation bar */
 }
 
@@ -174,7 +182,14 @@ nav a.active {
 header h1 {
   /* Styles specifically for the <h1> inside the header */
   font-size: 2.5em;
+  color: #333;
+  margin-bottom: 10px;
   /* TODO #4: Try changing the font-size. You can use: 2em, 3em, 48px, etc. */
+}
+
+.hero p {
+  font-size: 1.2em;
+  color: #666;
 }
 
 /* ============================================
@@ -199,6 +214,35 @@ main {
   /* Adds space inside the main content area */
 }
 
+section {
+  margin-bottom: 60px;
+}
+
+section h2 {
+  font-size: 2em;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+section p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
 /* ============================================
    BUTTON STYLES
    ============================================ */
@@ -216,9 +260,6 @@ button {
     - cursor: pointer; (shows a hand cursor on hover)
   */
 
-  /* TODO #6: Add your button styles here */
-
-  /* Default button styles - these make buttons look clickable */
   background-color: #4a90e2;
   color: white;
   padding: 12px 24px;
@@ -245,11 +286,7 @@ button:hover {
     - transition: all 0.3s ease; (to the button style above, for smooth animation)
   */
 
-  /* TODO #7: Add your hover styles here */
-
-  /* Hover effect - makes button darker and slightly larger */
   background-color: #357abd;
-  transform: scale(1.05);
 }
 
 /* Style for buttons inside anchor tags (like the contact button) */
@@ -262,6 +299,29 @@ a button {
 
 a button:hover {
   /* Inherit the button hover styles */
+}
+
+/* ============================================
+   PROJECT CARDS
+   ============================================ */
+
+.project-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.project-card h3 {
+  font-size: 1.3em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #666;
+  margin-bottom: 0;
 }
 
 /* ============================================
@@ -284,7 +344,20 @@ a button:hover {
 */
 
 .card {
-  /* TODO #8: Add your card styles here */
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card p {
+  margin-bottom: 15px;
 }
 
 /* ============================================
@@ -302,7 +375,11 @@ footer {
     - margin-top: 40px; (space above the footer)
   */
 
-  /* TODO #9: Add your footer styles here */
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 60px;
 }
 
 /* ============================================
@@ -337,6 +414,27 @@ img {
 
   margin: 20px 0;
   /* Adds space above and below images. */
+}
+
+/* ============================================
+   SMOOTH SCROLLING
+   ============================================ */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ============================================
+   LINK STYLES
+   ============================================ */
+
+a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
 }
 
 /* ============================================
